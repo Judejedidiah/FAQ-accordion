@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ'S Accordion</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>FAQ'S</h1>
+
+        <span>
+          <input type="search" name="search" placeholder="Search Questions" />
+        </span>
+      </div>
+      <div class="main">
+        <div class="faq-item">
+          <button
+            class="faq-question"
+          >
+            What technologies do you specialize in?
+          </button>
+
+          <div class="faqanswer">
+            I specialize in modern web technologies including HTML5, CSS3,
+            JavaScript (ES6+), React, Node.js, Express.js, MySQL, Git, and
+            responsive design principles. I also focus on performance
+            optimization, accessibility, and SEO best practices.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button
+          
+            class="faq-question"
+          >
+            Do you build fully responsive websites?
+          </button>
+
+          <div class="faqanswer">
+            Yes. Every website is designed with a mobile-first approach,
+            ensuring seamless performance across desktops, tablets, and
+            smartphones while maintaining consistent user experience and
+            functionality.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button
+            class="faq-question"
+          >
+            Can you integrate APIs and third-party services?
+          </button>
+
+          <div class="faqanswer">
+            Absolutely. I can integrate REST APIs, payment gateways,
+            authentication systems, databases, cloud services, email providers,
+            maps, and other third-party services to extend your application's
+            functionality.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button
+            class="faq-question"
+           
+          >
+            How do you ensure website performance and security?
+          </button>
+
+          <div class="faqanswer" >
+            I follow industry best practices such as code optimization, lazy
+            loading, image compression, secure authentication, input validation,
+            HTTPS implementation, and protection against common vulnerabilities
+            like XSS and SQL injection.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            What is your development workflow?
+          </button>
+
+          <div class="faqanswer">
+            My workflow includes requirement gathering, UI/UX planning,
+            development, version control with Git, testing, optimization,
+            deployment, and post-launch maintenance to ensure a reliable and
+            scalable product.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Do you provide maintenance and future updates?
+          </button>
+
+          <div class="faqanswer">
+            Yes. I offer ongoing maintenance, bug fixes, feature enhancements,
+            security updates, performance improvements, and technical support to
+            keep your website running smoothly as your business grows.
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      const btn = document.querySelectorAll(".faq-question");
+
+btn.forEach((button) => {
+    button.addEventListener("click", () => {
+        const faqanswer = button.nextElementSibling;
+        faqanswer.classList.toggle("active");
+    });
+});
+    </script>
+  </body>
+</html>
